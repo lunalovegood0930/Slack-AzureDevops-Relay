@@ -25,7 +25,6 @@ def main(request):
 
     try:
         request_json = request.get_json(silent=True)
-        request_args = request.args
     except Exception as e:
         # JSONパースエラー
         print(f"Error parsing JSON: {e}")
